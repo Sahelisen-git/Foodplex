@@ -1,0 +1,295 @@
+*{
+  padding:0;
+  margin:0;
+}
+body{
+  width: 99%;
+  height: 100%;
+  background-image: url('Background2.png');
+  background-size:cover;
+}
+.top{
+  display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    top: 0%;
+    width: 100%;
+    background-color: rgb(248, 164, 103);
+    height: 70px;
+    box-shadow: 1px 3px 3px 3px rgb(216, 216, 216);
+    z-index: 1000;
+ 
+}
+.logo{
+  font-size: 30px;
+  color:rgb(11, 11, 11);
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+.nav{
+  left:-180px;
+}
+a{
+  padding:5px 15px;
+  color:rgb(29, 25, 17);
+  font-size: 20px;
+  text-decoration:none;
+}
+a:hover{
+  color:white;
+  text-decoration: underline;
+  text-underline-position:under;
+}
+.search{
+  font-size: 25px;
+  color: rgb(44, 40, 33);
+}
+.search i{
+  padding:5px 20px;
+}
+/************heading**************/
+.heading{
+  display: flex;
+  justify-content: space-evenly;
+  padding-top:65px;
+  align-items:center;
+}
+.right{
+  margin-top: 40px;
+  width: 440px;
+  height: 440px;
+  background-image: url('food.jpg');
+  background-size:cover;
+  border-radius: 400px;
+  display: flex;
+  justify-content: center;
+  align-items:center;
+}
+.right::before{
+  width: 430px;
+  height: 430px;
+  border:2px solid white;
+  content: '';
+  position: absolute;
+  border-radius: 430px;
+  padding:10px;
+}
+
+/**********left************/
+.left p:nth-child(1){
+  color: white;
+  font-size: 30px;
+  letter-spacing: 1px;
+  font-style: italic;
+}
+.left h1{
+  font-size: 90px;
+  color:white;
+}
+.left p:nth-child(3){
+  color: orange;
+  font-size: 30px;
+  font-style: italic;
+}
+.left button{
+  width: 150px;
+  height: 30px;
+  font-size: 15px;
+  border-radius: 20px;
+  border:2px solid white;
+  background-color:transparent;
+  color:white;
+  margin:20px 0px;
+}
+/*********SocialMedia***************/
+.SocialMedia{
+  position: absolute;
+  right: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: column;
+  width: 40px;
+  height: 200px;
+  background-color:white;
+  font-size: 25px;
+
+}
+.SocialMedia i:hover {
+  color:orange;
+}
+
+
+/***************bottom***************/
+
+#food1,#food2{
+  background-size:cover;
+  width: 100px;
+  height: 100px;
+  border-radius: 100px;
+  margin: -30px 20px;
+  overflow-y: auto;
+  display: block; /* Ensures that margin-top applies properly */
+}
+#food1{
+  background-image: url('food1.png');
+}
+#food2{
+  background-image: url('food.jpg');
+}
+.menu{
+  display: flex;
+  margin:0px 100px;
+}
+.foodCard{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+.foodCard .card{
+  width: 300px;
+  margin-inline: 22px;
+  margin-top: 22px;
+}
+.card img{
+  width: 100%;
+  height: 250px;
+}
+.card p{
+  padding: 9px;
+  color: rgb(244, 197, 109);
+}
+.head{
+  text-align: center;
+  padding: 86px;
+  color: beige;
+}
+.about{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 140px;
+}
+.mainText {
+  margin-top: 42px;
+}
+.mainText h1{
+  font-size: 65px;
+  color: azure;
+}
+.mainText p{
+  margin-top: 22px;
+  color: rgb(240, 233, 217);
+}
+.mainText button{
+  margin-top: 22px;
+  width: 140px;
+  height: 40px;
+  background-color: rgb(255, 145, 0);
+  color: white;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.blogs{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+}
+.blogCard{
+  display: flex;
+  gap: 22px;
+  width: 500px;
+  padding: 22px;
+  background-color: #575656;
+  margin-inline: 22px;
+  color: white;
+  margin-top: 22px;
+}
+.blogCard img{
+  width: 300px;
+}
+.blogText p{
+  margin-top: 12px;
+}
+.blogText a{
+  padding: 6px 20px;
+  background-color: rgb(255, 102, 0);
+  color: white;
+  text-decoration: none;
+  position: relative;
+  top: 11px;
+}
+.reservation {
+  position: relative;
+  isolation: isolate;
+}
+
+.reservation__container h3 {
+  margin-top: 40px;
+  font-size: 2rem;
+  font-weight: 500;
+  font-family: var(--header-font-2);
+  color: var(--text-dark);
+  text-align: center;
+  color: antiquewhite;
+}
+
+.reservation__container form {
+  max-width: 400px;
+  margin-inline: auto;
+  margin-top: 4rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.reservation__container input {
+
+  padding: 0.75rem 1rem;
+  outline: none;
+  border: 1px solid var(--text-dark);
+  font-size: 1rem;
+  color: var(--text-dark);
+  font-weight: bolder;
+}
+
+.reservation__container input::placeholder {
+  color: var(--text-dark);
+}
+
+.reservation img {
+  display: none;
+}
+
+.footer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 66px;
+  margin-top: 66px;
+  background-color: rgb(85, 40, 8);
+  color: white;
+
+}
+.text p{
+  margin-top: 12px;
+}
+@media screen and (max-width:700px){
+  .foodDetail{
+      display: block;
+      text-align: center;
+      width: 90%;
+  }
+  .foodDetail img{
+      width: 90%;
+  }
+}
+@media screen and (max-width:400px){
+  .gallery img{
+      width: 90%;
+  }
+}
